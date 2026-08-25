@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#00FF00",
+    "rgb": [
+      0,
+      255,
+      0
+    ],
+    "threshold": 200.0
+  },
+  "rows": [
+    {
+      "state": "running-left",
+      "frames": [
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/00.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/01.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/02.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/03.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/04.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/05.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/06.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/running-left/frames/running-left/07.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "row": "look-row-9",
+  "reviewed_by": "independent_visual_worker",
+  "directions": [
+    {"degree": "000", "expected": "up", "verdict": "pass", "observed": "eyes and head plane point up"},
+    {"degree": "022.5", "expected": "up-right", "verdict": "pass", "observed": "upward gaze begins shifting screen-right"},
+    {"degree": "045", "expected": "up-right", "verdict": "pass", "observed": "nose and pupils advance screen-right with raised gaze"},
+    {"degree": "067.5", "expected": "up-right", "verdict": "pass", "observed": "clear right head plane retaining upward cue"},
+    {"degree": "090", "expected": "right", "verdict": "pass", "observed": "nose, pupils and face point screen-right"},
+    {"degree": "112.5", "expected": "down-right", "verdict": "pass", "observed": "right-facing family begins lowering eyes and chin"},
+    {"degree": "135", "expected": "down-right", "verdict": "pass", "observed": "right-facing head plane with stronger downward cue"},
+    {"degree": "157.5", "expected": "down-right", "verdict": "pass", "observed": "right-facing family approaches the down cardinal"}
+  ],
+  "continuity": "Nose, pupils and head plane move continuously from up through screen-right and then down; identity, scale, baseline and edges remain stable."
+}

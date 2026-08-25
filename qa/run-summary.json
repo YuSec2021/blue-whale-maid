@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid",
+  "spritesheet": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/final/spritesheet-extended.webp",
+  "validation": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/final/validation-extended.json",
+  "chroma_despill": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/chroma-despill-extended.json",
+  "contact_sheet": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/contact-sheet-extended.png",
+  "direction_sheet": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/look-directions.png",
+  "direction_semantics": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/direction-semantics.json",
+  "blind_direction_validation": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/direction-blind-validation.json",
+  "blind_review_resolution": null,
+  "continuity": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/look-continuity.json",
+  "review": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/review.json",
+  "package": "/Users/yusec/.codex/pets/blue-whale-maid"
+}

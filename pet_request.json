@@ -1,0 +1,298 @@
+{
+  "pet_id": "blue-whale-maid",
+  "display_name": "\u84dd\u8272\u5927\u80a5\u9c7c",
+  "description": "\u4e00\u53ea\u84dd\u53d1\u9cb8\u5c3e\u5973\u4ec6\u98ce\u683c\u7684Q\u7248\u5ba0\u7269\uff0c\u5f85\u673a\u65f6\u8db4\u7740\u8f7b\u8f7b\u5410\u6ce1\u6ce1\u3002.",
+  "created_at": "2026-08-25T08:07:23.453087+00:00",
+  "sprite_version_number": 2,
+  "atlas": {
+    "columns": 8,
+    "rows": 11,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 2288
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "row": 0,
+      "frames": 6,
+      "purpose": "calm resting, breathing, and blinking loop"
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "frames": 8,
+      "purpose": "rightward drag movement loop"
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "frames": 8,
+      "purpose": "leftward drag movement loop"
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "frames": 4,
+      "purpose": "greeting or attention gesture"
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "frames": 5,
+      "purpose": "hover or playful jump"
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "frames": 8,
+      "purpose": "blocked, failed, or cancelled reaction"
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "frames": 6,
+      "purpose": "waiting for approval, help, or user input"
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "frames": 6,
+      "purpose": "active task work or processing"
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "frames": 6,
+      "purpose": "ready or completed output review"
+    },
+    {
+      "state": "look-row-9",
+      "row": 9,
+      "frames": 8,
+      "directions": [
+        "000",
+        "022.5",
+        "045",
+        "067.5",
+        "090",
+        "112.5",
+        "135",
+        "157.5"
+      ],
+      "purpose": "clockwise look directions from up through down-right"
+    },
+    {
+      "state": "look-row-10",
+      "row": 10,
+      "frames": 8,
+      "directions": [
+        "180",
+        "202.5",
+        "225",
+        "247.5",
+        "270",
+        "292.5",
+        "315",
+        "337.5"
+      ],
+      "purpose": "clockwise look directions from down through up-left"
+    }
+  ],
+  "layout_guides": [
+    {
+      "state": "idle",
+      "path": "references/layout-guides/idle.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-right",
+      "path": "references/layout-guides/running-right.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-left",
+      "path": "references/layout-guides/running-left.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waving",
+      "path": "references/layout-guides/waving.png",
+      "width": 768,
+      "height": 208,
+      "frames": 4,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "jumping",
+      "path": "references/layout-guides/jumping.png",
+      "width": 960,
+      "height": 208,
+      "frames": 5,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "failed",
+      "path": "references/layout-guides/failed.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waiting",
+      "path": "references/layout-guides/waiting.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running",
+      "path": "references/layout-guides/running.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "review",
+      "path": "references/layout-guides/review.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "look-row-9",
+      "path": "references/layout-guides/look-row-9.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "look-row-10",
+      "path": "references/layout-guides/look-row-10.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "look-cardinals",
+      "path": "references/layout-guides/look-cardinals.png",
+      "width": 768,
+      "height": 208,
+      "frames": 4,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    }
+  ],
+  "references": [
+    {
+      "path": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/references/reference-01.webp",
+      "width": 854,
+      "height": 854,
+      "mode": "RGB",
+      "format": "WEBP",
+      "source_path": "/Users/yusec/my_product/codex-pet-deepseek/1.webp",
+      "copied_path": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/references/reference-01.webp"
+    },
+    {
+      "path": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/references/reference-02.webp",
+      "width": 854,
+      "height": 854,
+      "mode": "RGB",
+      "format": "WEBP",
+      "source_path": "/Users/yusec/my_product/codex-pet-deepseek/2.webp",
+      "copied_path": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/references/reference-02.webp"
+    },
+    {
+      "path": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/references/reference-03.webp",
+      "width": 822,
+      "height": 770,
+      "mode": "RGB",
+      "format": "WEBP",
+      "source_path": "/Users/yusec/my_product/codex-pet-deepseek/3.webp",
+      "copied_path": "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/references/reference-03.webp"
+    }
+  ],
+  "chroma_key": {
+    "hex": "#00FF00",
+    "rgb": [
+      0,
+      255,
+      0
+    ],
+    "name": "green",
+    "selection": "auto",
+    "score": 210.04
+  },
+  "pet_notes": "\u4ee53.webp\u7684\u8db4\u7761\u59ff\u6001\u548c\u5410\u6ce1\u6ce1\u6c1b\u56f4\u4f5c\u4e3aidle\u5f85\u673a\u52a8\u4f5c\u6838\u5fc3\uff1b\u4ee51.webp\u548c2.webp\u4f5c\u4e3a\u7ad9\u7acb\u5168\u8eab\u6bd4\u4f8b\u3001\u84dd\u8272\u957f\u53d1\u3001\u9cb8\u9c7c\u8033\u9ccd\u3001\u9cb8\u5c3e\u3001\u6df1\u84dd\u5973\u4ec6\u88d9\u3001\u767d\u56f4\u88d9\u4e0eQ\u7248\u8d34\u7eb8\u753b\u98ce\u53c2\u8003\u3002\u6240\u6709\u6700\u7ec8\u5e27\u7981\u6b62\u6587\u5b57\u3001\u9634\u5f71\u4e0e\u6f02\u6d6e\u88c5\u9970\u3002",
+  "style_preset": "sticker",
+  "style_notes": "\u9ad8\u5b8c\u6210\u5ea6\u65e5\u7cfbQ\u7248\u8d34\u7eb8\u63d2\u753b\uff0c\u7c97\u6df1\u84dd\u63cf\u8fb9\uff0c\u67d4\u548c\u84dd\u767d\u914d\u8272\uff0c\u7d27\u51d1\u5168\u8eab\u8f6e\u5ed3\uff1b\u4fdd\u7559\u89d2\u8272\u8eab\u4efd\u4f46\u53bb\u9664\u53c2\u8003\u56fe\u4e2d\u7684\u6240\u6709\u6587\u5b57\u3002",
+  "style_contract": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `sticker`: Polished sticker mascot with bold clean shapes, crisp outline, flat colors, and minimal highlight detail. User style notes: \u9ad8\u5b8c\u6210\u5ea6\u65e5\u7cfbQ\u7248\u8d34\u7eb8\u63d2\u753b\uff0c\u7c97\u6df1\u84dd\u63cf\u8fb9\uff0c\u67d4\u548c\u84dd\u767d\u914d\u8272\uff0c\u7d27\u51d1\u5168\u8eab\u8f6e\u5ed3\uff1b\u4fdd\u7559\u89d2\u8272\u8eab\u4efd\u4f46\u53bb\u9664\u53c2\u8003\u56fe\u4e2d\u7684\u6240\u6709\u6587\u5b57\u3002.",
+  "brand_name": "",
+  "brand_brief": "",
+  "brand_sources": [],
+  "pet_safe_style": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction.",
+  "primary_generation_skill": "$imagegen"
+}

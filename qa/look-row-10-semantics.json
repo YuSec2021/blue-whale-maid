@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "row": "look-row-10",
+  "reviewed_by": "independent_visual_worker",
+  "directions": [
+    {"degree": "180", "expected": "down", "verdict": "pass", "observed": "frontal eyes and chin point down"},
+    {"degree": "202.5", "expected": "down-left", "verdict": "pass", "observed": "downward gaze begins shifting screen-left"},
+    {"degree": "225", "expected": "down-left", "verdict": "pass", "observed": "nose and pupils advance screen-left with lowered gaze"},
+    {"degree": "247.5", "expected": "down-left", "verdict": "pass", "observed": "clear left head plane retaining downward cue"},
+    {"degree": "270", "expected": "left", "verdict": "pass", "observed": "nose, pupils and face point screen-left"},
+    {"degree": "292.5", "expected": "up-left", "verdict": "pass", "observed": "left-facing family begins raising eyes and chin"},
+    {"degree": "315", "expected": "up-left", "verdict": "pass", "observed": "left-facing head plane with stronger upward cue"},
+    {"degree": "337.5", "expected": "up-left", "verdict": "pass", "observed": "left-up pose approaches the up cardinal"}
+  ],
+  "boundary_continuity": {
+    "verdict": "pass",
+    "observed": "337.5 to 000 is continuous at normal size. The 157.5 to 180 metric warning reflects the natural side-down to front-down silhouette change without visible scale pop, identity break, or baseline jump."
+  }
+}

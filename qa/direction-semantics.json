@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "reviewed_by": "independent_final_visual_qa_worker",
+  "directions": [
+    {"degree":"000","expected":"up","verdict":"pass","observed":"frontal pupils and face plane lift clearly up","reason":"vertical cardinal is unmistakable"},
+    {"degree":"022.5","expected":"up-right","verdict":"pass","observed":"nose and head turn screen-right while raised pupils and chin retain up","reason":"both axes are visible"},
+    {"degree":"045","expected":"up-right","verdict":"pass","observed":"clear screen-right face plane with upward pupils and head angle","reason":"both axes are visible"},
+    {"degree":"067.5","expected":"up-right","verdict":"pass","observed":"stronger screen-right profile with elevated gaze","reason":"both axes are visible"},
+    {"degree":"090","expected":"right","verdict":"pass","observed":"nose, pupils and face point screen-right","reason":"horizontal cardinal is unmistakable"},
+    {"degree":"112.5","expected":"down-right","verdict":"pass","observed":"nose and head remain screen-right while pupils and chin begin lowering","reason":"both axes are visible"},
+    {"degree":"135","expected":"down-right","verdict":"pass","observed":"clear screen-right face plane with bowed head and lowered gaze","reason":"both axes are visible"},
+    {"degree":"157.5","expected":"down-right","verdict":"pass","observed":"right-facing profile remains visible while deep bow approaches down","reason":"both axes are visible"},
+    {"degree":"180","expected":"down","verdict":"pass","observed":"frontal lowered lids, pupils and chin read down","reason":"vertical cardinal is unmistakable"},
+    {"degree":"202.5","expected":"down-left","verdict":"pass","observed":"nose and face turn screen-left while lowered pupils and chin retain down","reason":"both axes are visible"},
+    {"degree":"225","expected":"down-left","verdict":"pass","observed":"clear screen-left face plane with lowered eyes and head","reason":"both axes are visible"},
+    {"degree":"247.5","expected":"down-left","verdict":"pass","observed":"stronger screen-left profile with visible downward head angle","reason":"both axes are visible"},
+    {"degree":"270","expected":"left","verdict":"pass","observed":"nose, pupils and face point screen-left","reason":"horizontal cardinal is unmistakable"},
+    {"degree":"292.5","expected":"up-left","verdict":"pass","observed":"screen-left profile with pupils and chin beginning to lift","reason":"both axes are visible"},
+    {"degree":"315","expected":"up-left","verdict":"pass","observed":"left-facing head plane with raised eyes and chin","reason":"both axes are visible"},
+    {"degree":"337.5","expected":"up-left","verdict":"warning","observed":"near-frontal horizontal cue is subtle; raised eyes and face clearly read up","reason":"blind horizontal ambiguity accepted because the labeled 315 to 337.5 to 000 loop preserves the screen-left approach without reversal"}
+  ],
+  "review_warnings": [
+    "337.5 horizontal blind ambiguity accepted from the labeled ordered loop",
+    "000 to 022.5 area-ratio warning accepted because the frontal-to-three-quarter turn has no visible scale pop",
+    "157.5 to 180 metric warnings accepted because the side-down-to-front-down transition keeps stable identity, head scale and baseline"
+  ]
+}

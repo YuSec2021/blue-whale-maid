@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#00FF00",
+    "rgb": [
+      0,
+      255,
+      0
+    ],
+    "threshold": 160.0
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "frames": [
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/idle/frames/idle/00.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/idle/frames/idle/01.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/idle/frames/idle/02.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/idle/frames/idle/03.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/idle/frames/idle/04.png",
+        "/Users/yusec/my_product/codex-pet-deepseek/pet-run-blue-whale-maid/qa/rows/idle/frames/idle/05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}
